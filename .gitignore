@@ -1,0 +1,17 @@
+# Arquivos de ambiente
+.env
+.env.local
+
+# Dependências do Composer (podem ser reinstaladas)
+/vendor/
+
+# Logs
+*.log
+
+# Backup do banco
+*.sql
+*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,434 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background-image: url('midias/back_acai.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-size: 100%;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.4);
+    z-index: 0;
+    pointer-events: none;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(75, 3, 143);
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+.cabecalho-menu {
+    display: flex;
+    gap: 117px;
+}
+
+.menu-item {
+    font-family: "Sarala", sans-serif;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 18px;
+    transition: all 0.1s linear;
+}
+
+.menu-item:hover {
+    color: #000000;
+    transform: scale(1.1);
+    background-color: #d8e1ff;
+    cursor: pointer;
+}
+
+.conteudo {
+    padding: 2% 12% 0% 12%;
+    border-top: 0.4px solid #030da1;
+}
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.div-foto {
+    width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.principal img {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+}
+
+.principal-foto {
+    border: 1px solid #030da1;
+    border-radius: 50%;
+}
+
+.principal-escrito { 
+    display: flex;
+    flex-direction: column;
+    width: 585px;
+    margin: 0 auto;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.escrito-titulo {
+    text-align: center;
+    font-weight: 500;
+    font-size: 48px;
+    color: #ffffff;
+    text-shadow: 0px 0px 4px #9500daf1;
+    font-family: neon;
+}
+
+.escrito-subtitulo {
+    width: 382px;
+    text-align: center;
+    padding-top: 8px;
+    font-family: neon;
+    font-weight: 500;
+    font-size: 18px;
+    color: #ffffff;
+    text-shadow: 0px 0px 4px #9500daf1;
+}
+
+.secundario {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(75, 3, 143, 0.5); 
+    border-left: 0.4px solid #ffffff;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 2%;
+}
+
+.paragrafo1 {
+    text-align: center;
+    font-family: neon;
+    font-weight: 300;
+    font-size: 32px;
+    color: #ffffff;
+    text-shadow: 0px 0px 1px #0616ff;
+    padding-top: 05px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.paragrafo2 {
+    text-align: justify;
+    font-family: neon;
+    font-weight: 300;
+    font-size: 26px;
+    color: #ffffff;
+    text-shadow: 0px 0px 1px #0616ff;
+    padding: 15px 20px 20px 20px;
+}
+
+.form-pedido-botao {
+    background: linear-gradient(90deg, #9500daf1 60%, #4b038f 100%);
+    color: #fff;
+    font-family: neon, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 40px;
+    margin: 24px auto;
+    cursor: pointer;
+    box-shadow: 0px 0px 12px #0616ff;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    display: block;
+    letter-spacing: 1px;
+    text-shadow: 0px 0px 4px #4b038f;
+}
+
+.form-pedido-botao:hover {
+    background: linear-gradient(90deg, #4b038f 60%, #9500daf1 100%);
+    transform: scale(1.07);
+    box-shadow: 0px 0px 20px #9500daf1;
+}
+
+.form-pedido {
+    background: rgba(75, 3, 143, 0.85);
+    border-radius: 16px;
+    box-shadow: 0 0 12px #9500daf1;
+    padding: 24px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 350px;
+    margin: 24px auto;
+    width: 90%;
+}
+
+.form-pedido label {
+    color: #fff;
+    font-family: neon, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    text-shadow: 0px 0px 4px #0616ff;
+}
+
+.form-pedido input,
+.form-pedido select {
+    padding: 8px 12px;
+    border: 1px solid #9500daf1;
+    border-radius: 8px;
+    background: #fff;
+    color: #4b038f;
+    font-size: 16px;
+    font-family: neon, sans-serif;
+    margin-bottom: 8px;
+    outline: none;
+    transition: border 0.2s;
+    width: 100%;
+}
+
+.form-pedido input:focus,
+.form-pedido select:focus {
+    border: 2px solid #0616ff;
+}
+
+.form-pedido button[type="submit"] {
+    background: linear-gradient(90deg, #9500daf1 60%, #4b038f 100%);
+    color: #fff;
+    font-family: neon, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+    margin-top: 8px;
+    cursor: pointer;
+    box-shadow: 0px 0px 8px #0616ff;
+    transition: background 0.2s, transform 0.2s;
+    width: 100%;
+}
+
+.form-pedido button[type="submit"]:hover {
+    background: linear-gradient(90deg, #4b038f 60%, #9500daf1 100%);
+    transform: scale(1.05);
+}
+
+.modal-pedido {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.7);
+}
+
+.modal-conteudo {
+    background: #fff;
+    margin: 10% auto;
+    padding: 30px 20px;
+    border-radius: 16px;
+    width: 350px;
+    box-shadow: 0 0 20px #9500daf1;
+    position: relative;
+    max-width: 90%;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #9500daf1;
+    cursor: pointer;
+}
+
+.fechar-modal:hover {
+    color: #4b038f;
+}
+
+/* 768px a 1024px */
+@media screen and (max-width: 1024px) {
+    .cabecalho-menu {
+        gap: 80px;
+    }
+    
+    .conteudo {
+        padding: 2% 8% 0% 8%;
+    }
+    
+    .principal-escrito {
+        width: 90%;
+        max-width: 585px;
+    }
+    
+    .escrito-titulo {
+        font-size: 42px;
+    }
+    
+    .escrito-subtitulo {
+        width: 90%;
+        max-width: 382px;
+    }
+    
+    .paragrafo1 {
+        font-size: 28px;
+    }
+    
+    .paragrafo2 {
+        font-size: 22px;
+    }
+    
+    .div-foto, .principal img {
+        width: 350px;
+        height: 350px;
+    }
+}
+
+/* 576px a 768px */
+@media screen and (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .cabecalho-menu {
+        gap: 40px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .conteudo {
+        padding: 2% 5% 0% 5%;
+    }
+    
+    .escrito-titulo {
+        font-size: 36px;
+    }
+    
+    .paragrafo1 {
+        font-size: 24px;
+    }
+    
+    .paragrafo2 {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .div-foto, .principal img {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .form-pedido-botao {
+        font-size: 20px;
+        padding: 14px 30px;
+    }
+}
+
+/* até 576px */
+@media screen and (max-width: 576px) {
+    .cabecalho-menu {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .menu-item {
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+    
+    .conteudo {
+        padding: 2% 3% 0% 3%;
+    }
+    
+    .escrito-titulo {
+        font-size: 28px;
+    }
+    
+    .escrito-subtitulo {
+        font-size: 16px;
+        width: 100%;
+    }
+    
+    .paragrafo1 {
+        font-size: 20px;
+        padding: 5px 10px;
+    }
+    
+    .paragrafo2 {
+        font-size: 18px;
+        padding: 10px 15px 15px 15px;
+    }
+    
+    .div-foto, .principal img {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .form-pedido-botao {
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+    
+    .form-pedido {
+        padding: 20px;
+    }
+    
+    .modal-conteudo {
+        width: 90%;
+        margin: 20% auto;
+    }
+}
+
+/* até 360px */
+@media screen and (max-width: 360px) {
+    .div-foto, .principal img {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .escrito-titulo {
+        font-size: 24px;
+    }
+    
+    .paragrafo1 {
+        font-size: 18px;
+    }
+    
+    .paragrafo2 {
+        font-size: 16px;
+    }
+    
+    .form-pedido-botao {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
