@@ -48,7 +48,7 @@ Pré-requisitos
 
 1 Copiar o projeto
 
-    - git clone https://github.com/seu-usuario/acai-santareno.git
+    - git clone https://github.com/ffilipebarroso/acai-santareno.git
     - cd acai-santareno
 
 2. Configurar o ambiente
@@ -68,7 +68,7 @@ Como Usar:
 
 Para o Cliente:
 
-    - Acesse http://localhost/acai-santareno/
+    - Acesse http://localhost/acai_santareno/
     - Preencha as quantidades desejadas
     - Selecione a data de retirada
     - Clique em "Fazer Pedido"
